@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Pixel Town</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading screen -->
+    <div id="loading">
+        <div id="loading-text">Загрузка...</div>
+        <div class="loading-bar"></div>
+    </div>
+
+    <!-- Game canvas -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Building name label (shown on hover) -->
+    <div id="building-name"></div>
+
+    <!-- Tooltip (shown when character arrives) -->
+    <div id="tooltip"></div>
+
+    <!-- Scroll detail overlay -->
+    <div id="scroll-overlay">
+        <div id="scroll-parchment">
+            <button id="scroll-close">✕</button>
+            <div id="scroll-content"></div>
+        </div>
+    </div>
+
+    <!-- Fade overlay for scene transitions -->
+    <div id="fade-overlay"></div>
+
+    <!-- Back button (shown in interiors) -->
+    <div id="back-btn">← Назад</div>
+
+    <!-- Debug hint -->
+    <div id="debug-hint">D — debug</div>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/walkmap.js"></script>
+    <script src="js/pathfinder.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/character.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
